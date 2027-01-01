@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+.pytest_cache/
+.ruff_cache/
+chroma_db/
+*.pyc
