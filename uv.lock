@@ -2921,6 +2921,7 @@ dependencies = [
     { name = "fastapi" },
     { name = "pydantic-settings" },
     { name = "pypdf" },
+    { name = "python-dotenv" },
     { name = "python-multipart" },
     { name = "uvicorn", extra = ["standard"] },
 ]
@@ -2939,6 +2940,7 @@ requires-dist = [
     { name = "fastapi", specifier = ">=0.170.9" },
     { name = "pydantic-settings", specifier = ">=2.16.4" },
     { name = "pypdf", specifier = ">=7.4.2" },
+    { name = "python-dotenv", specifier = ">=1.2.5" },
     { name = "python-multipart", specifier = ">=0.0.37" },
     { name = "uvicorn", extras = ["standard"], specifier = ">=0.58.0" },
 ]
